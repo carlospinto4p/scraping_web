@@ -2,6 +2,11 @@
 ## Changelog - WebScraping
 
 
+### v0.3.40 - 25th October 2026
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v0.3.39 - 22nd October 2026
 
 - `.claude/rules/committing.md`: synced the trimmed canonical
@@ -217,14 +222,3 @@
 ### v0.3.11 - 20th April 2026
 
 - Synced canonical `.gitignore` from programme (direnv block).
-
-
-### v0.3.10 - 17th April 2026
-
-- `.gitattributes`: Added LF line ending normalization.
-
-
-### v0.3.9 - 15th April 2026
-
-- `.claude/`: cross-project migration landed today:
-  - Removed `.claude/hooks/pre-commit-tests.sh`; replaced by a global dispatcher at `~/.claude/hooks/pre-commit-tests.sh` that invokes `scripts/pre-commit.sh` on `git commit`. Added `scripts/pre-commit.sh` with the project-local test command.
