@@ -2,6 +2,24 @@
 ## Changelog - WebScraping
 
 
+### v0.3.44 - 13th December 2026
+
+- Added tests for the helpers in `scripts/playwright_tutorial.py`.
+  Before, `tests/unit/` was empty and pytest exited with code 5:
+  - `tests/unit/test_playwright_tutorial.py`: 8 tests with a stand-in
+    page, covering the link limit, the text cut-offs, the button label
+    fallback and skipped empty headings.
+  - `tests/integration/test_playwright_tutorial.py`: 4 tests on real
+    headless Chromium with a local HTML page (no network). They skip
+    when the browser is not installed.
+- Updated `pyproject.toml`: pytest imports from `scripts/` and knows the
+  `integration` mark.
+- Fixed the log format in `scripts/playwright_tutorial.py`: each line
+  now shows its level next to the time.
+- Updated `.claude/rules/testing.md`: the command for the integration
+  tests.
+
+
 ### v0.3.43 - 13th December 2026
 
 - Updated `.claude/rules/committing.md` from programme: the

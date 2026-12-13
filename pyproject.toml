@@ -1,6 +1,6 @@
 [project]
 name = "web-scraping"
-version = "0.3.43"
+version = "0.3.44"
 description = "Web scraping tutorial"
 authors = [
     { name = "Carlos Pinto", email = "carlospinto4p@gmail.com" },
@@ -36,3 +36,6 @@ select = ["E4", "E7", "E9", "F"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# The tested code lives in `scripts/`, which is not a package.
+pythonpath = ["scripts"]
+markers = ["integration: runs real headless Chromium (no network)"]

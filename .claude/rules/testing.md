@@ -58,4 +58,9 @@ They never depend on external services or real data files.
 ```bash
 # Unit tests (default, fast)
 uv run pytest tests/unit -v
+
+# Integration tests: real headless Chromium on a local HTML page,
+# skipped when Playwright's browser is missing. Install it with
+# `uv run playwright install --only-shell chromium`.
+uv run pytest tests/integration -v
 ```

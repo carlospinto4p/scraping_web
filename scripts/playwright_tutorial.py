@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 def main() -> None:
     logging.basicConfig(
         level=logging.INFO,
-        format="%(asctime)s  %(message)s",
+        format="%(asctime)s %(levelname)-8s %(message)s",
         datefmt="%H:%M:%S",
     )
     # Notar que este `with` es un context manager:
