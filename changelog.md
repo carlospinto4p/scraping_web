@@ -2,6 +2,16 @@
 ## Changelog - WebScraping
 
 
+### v0.3.45 - 13th December 2026
+
+- Updated the changelog pre-commit guards:
+  - `.pre-commit-scripts/check_changelog_headers.sh`: deleting one copy
+    of a version entry that appears twice in the staged changelogs no
+    longer counts as overwriting it.
+  - `.pre-commit-scripts/check_version_changelog.sh`: also checks a
+    version bump in the root `CMakeLists.txt`.
+
+
 ### v0.3.44 - 13th December 2026
 
 - Added tests for the helpers in `scripts/playwright_tutorial.py`.
