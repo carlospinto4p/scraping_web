@@ -2,6 +2,11 @@
 ## Changelog - WebScraping
 
 
+### v0.3.42 - 13th December 2026
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v0.3.41 - 12th December 2026
 
 - Added `.pre-commit-scripts/check_lock_version.py` and a
@@ -225,13 +230,3 @@
 ### v0.3.13 - 9th May 2026
 
 - Updated `.claude/rules/versioning.md` (1.0 → 1.1): rewrote changelog-format section to fix rule/example contradiction; threshold now stated as "3+ top-level bullets touching the same module → group under a parent"; sub-bullet patterns reorganised; added "When NOT to group" section. Synced from programme v2.52.144.
-
-
-### v0.3.12 - 8th May 2026
-
-- Synced canonical rules from `programme` v2.52.139/v2.52.140: `backlog`, `refactoring`, `optimization`, `improvements` rules promoted to global (`~/.claude/rules/`) and removed locally; `versioning.md` updated with depth-based-cadence batch exception.
-
-
-### v0.3.11 - 20th April 2026
-
-- Synced canonical `.gitignore` from programme (direnv block).
