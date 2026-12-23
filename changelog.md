@@ -2,6 +2,11 @@
 ## Changelog - WebScraping
 
 
+### v0.3.48 - 23rd December 2026
+
+- Rotated changelog: archived 2 entries to `changelog/2026.md`.
+
+
 ### v0.3.47 - 22nd December 2026
 
 - Corrected `.claude/rules/testing.md`: the unit tests are in `tests/unit/`,
@@ -246,13 +251,3 @@
 ### v0.3.19 - 8th June 2026
 
 - Synced reworded `versioning.md` changelog-prepend guidance from programme — insert a new entry above the top header instead of replacing it.
-
-
-### v0.3.18 - 4th June 2026
-
-- Synced `.claude/rules/committing.md` from the programme registry: step 6 now scopes `uv.lock` regeneration to code-related bumps only — non-code patch bumps (`.claude/` config, docs, changelog, rule syncs) skip `uv lock`.
-
-
-### v0.3.17 - 3rd June 2026
-
-- Synced `.claude/rules/testing.md` from the programme registry: added the SQLite-backed fixtures pointer to the session-scoped template pattern (see the shared `testing-python` rule).
